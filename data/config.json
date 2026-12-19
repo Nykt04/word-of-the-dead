@@ -1,0 +1,30 @@
+{
+  "field": {
+    "viewport_width": 640,
+    "viewport_height": 360,
+    "hud_height": 32,
+    "lane_count": 5,
+    "lane_height": 48,
+    "lanes_start_y": 40,
+    "gate_x": 96,
+    "guardian_x": 72,
+    "spawn_x": 664
+  },
+  "gate": {
+    "max_hp": 10
+  },
+  "typing": {
+    "base_wilt_duration": 0.6
+  },
+  "guardian": {
+    "hop_duration": 0.08,
+    "seed_speed": 560.0
+  },
+  "phase1_spawner": {
+    "enemy_id": "shambler",
+    "initial_delay": 0.8,
+    "spawn_interval": 2.4,
+    "min_interval": 1.35,
+    "interval_ramp_per_spawn": 0.03
+  }
+}

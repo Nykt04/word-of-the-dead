@@ -1,0 +1,12 @@
+{
+  "shambler": {
+    "hp": 1,
+    "speed": 20.0,
+    "word_difficulty": "easy",
+    "word_len": [3, 5],
+    "gate_damage": 2,
+    "dew": 4,
+    "score": 10,
+    "eats_plants": true
+  }
+}

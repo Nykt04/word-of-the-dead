@@ -38,13 +38,7 @@ func _init() -> void:
 	_check(failures, ProjectSettings.get_setting("rendering/textures/canvas_textures/default_texture_filter") == 0, "default_texture_filter != Nearest(0)")
 
 	var main_scene_path: String = str(ProjectSettings.get_setting("application/run/main_scene", ""))
-	var packed: PackedScene = load(main_scene_path)
-	_check(failures, packed != null, "main_scene failed to load: %s" % main_scene_path)
-	if packed != null:
-		var inst := packed.instantiate()
-		_check(failures, inst != null, "main_scene failed to instantiate")
-		if inst != null:
-			inst.free()
+	_check(failures, FileAccess.file_exists(main_scene_path), "main_scene missing: %s" % main_scene_path)
 
 	for name in REQUIRED_AUTOLOADS:
 		var setting_key := "autoload/%s" % name

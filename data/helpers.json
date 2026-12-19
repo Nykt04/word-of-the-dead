@@ -1,0 +1,7 @@
+{
+  "stump": { "word": "stump", "cost": 25, "hp": 12, "cooldown": 8.0, "behavior": "block" },
+  "thornvine": { "word": "thorn", "cost": 30, "hp": 6, "cooldown": 9.0, "behavior": "damage_on_touch" },
+  "dewdrop": { "word": "dew", "cost": 20, "hp": 4, "cooldown": 10.0, "behavior": "produce_dew" },
+  "puffcap": { "word": "puff", "cost": 35, "hp": 6, "cooldown": 12.0, "behavior": "slow_aura" },
+  "bombberry": { "word": "berry", "cost": 45, "hp": 3, "cooldown": 16.0, "behavior": "explode_after_fuse" }
+}

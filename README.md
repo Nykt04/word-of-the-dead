@@ -22,11 +22,13 @@ $godot = (Get-ChildItem "$env:LOCALAPPDATA\Microsoft\WinGet\Packages\GodotEngine
 ```
 
 ## Headless Verification & Tests
-Run the project headless for a few frames (loads `main.tscn` and all autoloads) and run the Phase 0 smoke test:
+Run the project headless for a few frames (loads `main.tscn` and all autoloads) and run the automated test suite:
 
 ```powershell
-& $godot --headless --path . --quit-after 3
+& $godot --headless --path . --quit-after 10
 & $godot --headless --path . --script res://tests/test_phase0_smoke.gd
+& $godot --headless --path . --script res://tests/test_word_provider.gd
+& $godot --headless --path . res://tests/test_phase1_runner.tscn
 ```
 
 ## Project Docs
